@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\admin\\desktop\\s2\\cpp\\debugworkshop\\debugworkshop\\shapes\\shape.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\admin\\desktop\\s2\\cpp\\debugworkshop\\debugworkshop\\shapes\\shape.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
